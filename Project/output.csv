@@ -1,0 +1,6 @@
+stuid,name,age,dept,marks,passed,grade,year,dob,birthyear,birthmonth,birthday
+101,a,20,CSE,88,True,A,1st Year,2020-07-04,2020,7,4
+102,b,21,IT,76,True,B,2nd Year,2019-08-30,2019,8,30
+103,c,19,CSE,55,False,F,1st Year,2013-10-30,2013,10,30
+104,d,22,IT,95,True,A+,3rd Year,2006-09-13,2006,9,13
+105,e,20,ECE,74,True,B,1st Year,2010-05-16,2010,5,16
